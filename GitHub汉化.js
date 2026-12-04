@@ -74,13 +74,13 @@ I18N.conf = {
      * 导入仓库 /new/import
      * ...
      */
-    rePagePath: /^\/($|home|dashboard|feed|copilot|spark|signup|account_verifications|login\/oauth|login|logout|sessions?|password_reset|orgs|explore|topics|notifications\/subscriptions|notifications|watching|stars|issues|pulls|repos|search|trending|showcases|new\/(import|project)|new|import|settings\/(profile|admin|appearance|accessibility|notifications|billing|emails|security_analysis|security-log|security|auth|sessions|keys|ssh|gpg|organizations|enterprises|blocked_users|interaction_limits|code_review_limits|repositories|codespaces|models|codespaces\/allow_permissions|deleted_repositories|packages|copilot|pages|replies|installations|apps\/authorizations|reminders|sponsors-log|apps|(?:personal-access-|)tokens|developers|applications\/new|applications|connections\/applications|education\/benefits|credentials)|settings|installations\/new|marketplace|apps|account\/(organizations\/new|choose|upgrade|billing\/history)|projects|redeem|discussions|collections|sponsors|sponsoring|github-copilot\/(signup|free_signup|code-review-waitlist|pro)|codespaces|developer\/register|features|security|sitemap|education|mcp)|^\/users\/[^\/]+\/(projects|packages|succession\/invitation)/,
+    rePagePath: /^\/($|home|dashboard|feed|copilot|spark|signup|account_verifications|login\/oauth|login|logout|sessions?|password_reset|orgs|explore|topics|notifications\/subscriptions|notifications|watching|stars|issues|pulls|repos|search|trending|showcases|new\/(import|project)|new|import|settings\/(profile|admin|appearance|accessibility|notifications|billing|emails|security_analysis|security-log|security|auth|sessions|keys|ssh|gpg|organizations|enterprises|blocked_users|interaction_limits|code_review_limits|repositories|issue-types|issue-fields|codespaces|models|codespaces\/allow_permissions|deleted_repositories|packages|copilot|pages|replies|installations|apps\/authorizations|reminders|sponsors-log|apps|(?:personal-access-|)tokens|developers|applications\/new|applications|connections\/applications|education\/benefits|credentials)|settings|installations\/new|marketplace|apps|account\/(organizations\/new|choose|upgrade|billing\/history)|projects|redeem|discussions|collections|sponsors|sponsoring|github-copilot\/(signup|free_signup|code-review-waitlist|pro)|codespaces|developer\/register|features|security|sitemap|education|mcp)|^\/users\/[^\/]+\/(projects|packages|succession\/invitation)/,
 
     // 仓库路径
     rePagePathRepo: /^\/[^\/]+\/[^\/]+\/(issues|pulls|pull|tree|watchers|stargazers|new|edit|delete|upload|find|models|wiki|branches|discussions|activity|rules|releases|packages|tags|labels|milestones?|compare|commit|blob|blame|actions(\/metrics\/(usage|performance))?|runs|deployments|security|pulse|community|forks|fork|import|graphs\/(contributors|community|traffic|commit-activity|code-frequency)|network$|network\/(dependencies|dependents|updates|members)|settings\/(access|code_review_limits|interaction_limits|branches|branch_protection_rules|tag_protection|rules|actions|models\/access-policy|hooks|copilot\/(code_review|coding_agent|internet_access|mcp)|suggestions|environments|codespaces|pages|security_analysis|dependabot_rules|keys|secrets|variables|installations|notifications|key_links)|settings|transfer|projects\/new|projects|pkgs|contribute|subscription|invitations|codespaces|attestations|custom-properties|reported_content|agents|tasks)/,
 
     // 组织路径
-    rePagePathOrg: /^\/[^\/]+\/[^\/]+\/(repositories\/new|repositories|sponsoring|discussions|projects|packages|teams|new-team|people|outside-collaborators|pending_collaborators|dashboard|billing_managers\/new|invitations?|settings\/(profile|billing|roles|member_privileges|teams|import-export|blocked_users|interaction_limits|code_review_limits|moderators|repository-defaults|rules|codespaces|copilot|actions|hooks|discussions|packages|pages|projects|security_analysis|security|dependabot_rules|domains|secrets|variables|oauth_application_policy|installations|personal-access-token|reminders|sponsors-log|audit-log|deleted_repositories|applications\/new|applications|apps\/new|apps|publisher|policies\/repositories|custom-properties|issue-fields|sandboxes)|topics|domain\/new|audit-log\/event_settings|billing\/(history|plans)|policies\/applications)|^\/[^\/]+\/(enterprise_plan|sponsoring)/,
+    rePagePathOrg: /^\/[^\/]+\/[^\/]+\/(repositories\/new|repositories|sponsoring|discussions|projects|packages|teams|new-team|people|outside-collaborators|pending_collaborators|dashboard|billing_managers\/new|invitations?|settings\/(profile|billing|roles|member_privileges|teams|import-export|blocked_users|interaction_limits|code_review_limits|moderators|repository-defaults|rules|codespaces|copilot|actions|hooks|discussions|packages|pages|projects|security_analysis|security|dependabot_rules|domains|secrets|variables|oauth_application_policy|installations|personal-access-token|reminders|sponsors-log|audit-log|deleted_repositories|applications\/new|applications|apps\/new|apps|publisher|policies\/repositories|custom-properties|issue-types|issue-fields|sandboxes)|topics|domain\/new|audit-log\/event_settings|billing\/(history|plans)|policies\/applications)|^\/[^\/]+\/(enterprise_plan|sponsoring)/,
 
     // 特定页面，启用`字符数据`监测
     characterDataPage: ['repository/new', 'repository/edit', 'new', 'new/import', 'orgs/repositories/new', 'repository', 'repository/blob', 'repository/pull', 'marketplace', 'homepage', 'dashboard', 'repository/issues', 'repository/commit', 'repository/actions', 'repository/pulls', 'copilot', 'spark', 'repository/settings/rules', 'issues', 'pulls', 'repos', 'settings/billing', 'settings/blocked_users'],
@@ -825,6 +825,41 @@ I18N["zh-CN"]["public"] = { // 公共区域翻译
             "Sign in": "登录",
             "Sign up": "注册",
 
+        // 公开站点新版导航
+        "Navigation Menu": "导航菜单",
+        "Products": "产品",
+        "Developers": "开发者",
+        "Businesses": "企业",
+        "Build & Ship": "构建与交付",
+        "All Features": "全部功能",
+        "Repository hosting, code review, and collaboration": "仓库托管、代码审查和协作",
+        "AI coding agent for tasks, projects, and automated work": "处理任务、项目和自动化工作的 AI 编程智能体",
+        "CI/CD and automation": "CI/CD 与自动化",
+        "Quality analysis, fixes, and enforcement": "代码质量分析、修复与规则执行",
+        "Cloud development environments": "云端开发环境",
+        "Vulnerability detection and remediation": "漏洞检测与修复",
+        "Secret scanning and leak prevention": "机密扫描与泄露防护",
+        "Secret Protection": "机密保护",
+        "Build with Copilot": "使用 Copilot 开发",
+        "Customize Copilot": "自定义 Copilot",
+        "Trending repos": "热门仓库",
+        "Developer articles": "开发者文章",
+        "Certifications": "认证",
+        "By Stage": "按发展阶段",
+        "By Industry": "按行业",
+        "See all industries": "查看所有行业",
+        "Evaluate GitHub": "评估 GitHub",
+        "Trust Center": "信任中心",
+        "Add-ons": "附加服务",
+        "Enterprise-grade code security": "企业级代码安全",
+        "Copilot for business": "面向企业的 Copilot",
+        "Learn & Connect": "学习与交流",
+        "Resource center": "资源中心",
+        "Community Forum": "社区论坛",
+        "More items": "更多选项",
+        "Code Security": "代码安全",
+        "Secure": "安全防护",
+
         // 搜索栏
             "Search or jump to...": "搜索或跳转到…",
             "Type": "请键入",
@@ -991,6 +1026,9 @@ I18N["zh-CN"]["public"] = { // 公共区域翻译
                 "Disable": "禁用",
                 "Disabled": "禁用",
                 "Documentation": "文档",
+
+                // 功能预览名称
+                "New issue timeline": "新版议题时间线",
 
                 "Colorblind themes": "色盲主题",
                     "Varying by gender and geography, color blindness can affect on average 8% of men and up to 0.5% of women. Our previous colorblind theme has been split into two new themes:": "色盲会因性别和地域的不同而有所不同，平均而言，色盲会影响约 8% 的男性和约 0.5% 的女性。我们之前的色盲主题被分为两个新主题：",
@@ -6554,6 +6592,16 @@ I18N["zh-CN"]["settings/copilot"] = { // 设置 - GitHub Copilot
     "static": { // 静态翻译
         ...I18N["zh-CN"]["settings-menu"]["static"],
 
+        // 个人代码审查偏好
+        "Review effort level": "审查力度",
+        "Default (Balanced)": "默认（均衡）",
+        "Lite": "轻量",
+        "Balanced": "均衡",
+        "Max": "最高",
+        "Adaptive": "自适应",
+        "Review new pushes": "审查新的推送",
+        "Review draft pull requests": "审查拉取请求草案",
+
         // GitHub Copilot https://github.com/settings/copilot/features
             "Trained on billions of lines of code,": "经过数十亿行代码的训练，",
             "turns natural language prompts into coding suggestions across dozens of languages.": "将自然语言提示转换为多种语言的编码建议。",
@@ -8993,6 +9041,11 @@ I18N["zh-CN"]["page-new-repo"] = {// 仓库 - 新建/导入/复刻仓库
     "static": { // 静态翻译
         ...I18N["zh-CN"]["repository-public"]["static"],
 
+        // SHA-256 仓库公开预览
+        "Hash algorithm": "哈希算法",
+        "Choose a hash algorithm": "选择哈希算法",
+        "You can't change a repository's hash algorithm after you create it.": "仓库创建后无法更改哈希算法。",
+
         // 新建仓库 https://github.com/new
             "Create a new repository": "新建仓库",
                 "A repository contains all project files, including the revision history.": "仓库包含项目中的所有文件，包括修订历史记录。",
@@ -10411,6 +10464,26 @@ I18N["zh-CN"]["repository/issues"] = { // 仓库 - 议题页面
         ...I18N["zh-CN"]["repository-public"]["static"],
         ...I18N["zh-CN"]["repository/pull_issue_public"]["static"],
 
+        // 议题状态、看板与新版时间线
+        "Issue statuses": "议题状态",
+        "Active": "处理中",
+        "Backlog": "待规划",
+        "Todo": "待办",
+        "In progress": "进行中",
+        "In review": "审查中",
+        "Repository boards": "仓库看板",
+        "Board layout": "看板布局",
+        "View options": "视图选项",
+        "Group by status": "按状态分组",
+        "Swimlanes": "泳道",
+        "Visible fields": "显示字段",
+        "Try the new timeline": "试用新版时间线",
+        "✨ Try the new timeline": "✨ 试用新版时间线",
+        "Turn off Issue timeline preview": "关闭议题时间线预览",
+        "Mentioned in": "引用此议题的条目",
+        "Newest first": "最新优先",
+        "Oldest first": "最早优先",
+
         // 仓库 --> 议题 标签卡/<user-name>/<repo-name>/issues
         // /<user-name>/<repo-name>/labels/<label-name>
             "Views": "视图",
@@ -11275,6 +11348,10 @@ I18N["zh-CN"]["repository/pulls"] = { // 仓库 - 拉取请求页面
         ...I18N["zh-CN"]["repository/issues"]["static"],
         ...I18N["zh-CN"]["repository/pull_issue_public"]["static"],
 
+        // 新版拉取请求列表
+        "Sort by Newest descending": "按创建时间从新到旧排序",
+        "Sort…": "排序…",
+
         // 仓库 --> 拉取请求 标签卡 /<user-name>/<repo-name>/pulls
             "No pull requests matched your search": "没有与搜索匹配的拉取请求",
             "Search pull requests": "搜索拉取请求",
@@ -11371,6 +11448,16 @@ I18N["zh-CN"]["repository/pull"] = { // 仓库 - 某个拉取请求页面
     "static": { // 静态翻译
         ...I18N["zh-CN"]["repository-public"]["static"],
         ...I18N["zh-CN"]["repository/pull_issue_public"]["static"],
+
+        // 新版拉取请求概览
+        "Try the Overview page": "试用概览页面",
+        "✨ Try the Overview page": "✨ 试用概览页面",
+        "Remove from queue": "移出合并队列",
+        "Copy head branch name": "复制源分支名称",
+        "Readiness summary": "合并准备情况",
+        "Failed optional checks": "失败的可选检查",
+        "Stacked pull requests": "堆叠拉取请求",
+        "Stack map": "堆叠关系图",
 
         // 某条具体的拉取请求 /<user-name>/<repo-name>/pull/<id> >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
             // 顶部提醒
@@ -19704,6 +19791,17 @@ I18N["zh-CN"]["repository/settings/copilot/code_review"] = {
         ...I18N["zh-CN"]["repository-settings-menu"]["static"],
         ...I18N["zh-CN"]["orgs-settings-menu"]["static"],
 
+        // 代码审查力度与依赖扫描
+        "Adaptive": "自适应",
+        "Maximum review effort": "最高审查力度",
+        "No limit": "无限制",
+        "Auto-approval": "自动批准",
+        "Allow Copilot approvals to count toward merge requirements": "允许 Copilot 的批准计入合并要求",
+        "Search public repositories": "搜索公开仓库",
+        "Dependency scans": "依赖项扫描",
+        "Dependency vulnerabilities": "依赖项漏洞",
+        "License compliance": "许可证合规性",
+
         // 代码审查
             "Copilot code review": "Copilot 代码审查",
                 "Copilot reviews your pull requests, flagging bugs and suggesting improvements as inline comments.": "Copilot 审查您的拉取请求，以行内评论标记错误并提出改进建议。",
@@ -21089,6 +21187,29 @@ I18N["zh-CN"]["homepage"] = { // 未登录的首页
         "Free Enterprise trial": "免费试用企业版", // 已登录
         "Explore upcoming releases": "探索即将发布的产品", // 已登录
 
+        // 官网首页与 Copilot Fusion
+        "GitHub Universe ‘26 Recap": "GitHub Universe ’26 回顾",
+        "Software still starts": "软件的起点",
+        "with you": "依然是你",
+        "Software still starts with you": "软件的起点依然是你",
+        "Let Copilot handle the models": "让 Copilot 为你调度模型",
+        "Copilot Fusion selects or combines models to balance quality, speed, and cost for the task.": "Copilot Fusion 会选择或组合模型，为当前任务平衡质量、速度和成本。",
+        "Get started for free": "免费开始使用",
+        "GitHub Platform": "GitHub 平台",
+        "More ways to use GitHub": "探索 GitHub 的更多用法",
+        "See plans and pricing": "查看方案与定价",
+        "Explore Actions": "探索 GitHub Actions",
+        "Explore Code Quality": "探索代码质量",
+        "Explore Code Security": "探索代码安全",
+        "Explore Secret Protection": "探索机密保护",
+        "Vulnerability detection and response": "漏洞检测与响应",
+        "Previous testimonial": "上一条客户评价",
+        "Next testimonial": "下一条客户评价",
+        "Learn": "学习",
+        "Build": "开发",
+        "Integrations": "集成",
+        "GitHub Universe '26 Recap": "GitHub Universe ’26 回顾",
+
         // 代码
             "Write, test, and fix code quickly with GitHub Copilot, from simple boilerplate to complex features.": "使用 GitHub Copilot 快速编写、测试和修复代码，从简单的样板代码到复杂功能都能胜任。",
         "Plan": "计划",
@@ -21801,6 +21922,10 @@ I18N["zh-CN"]["notifications"] = { // 通知页面
         "Notifications": "通知",
         "All": "所有",
         "Unread": "未读",
+
+        // 通知原因
+        "Team mention": "团队被提及",
+        "team mention": "团队被提及",
 
         "Switch inbox": "切换收件箱", // Android UA 下出现
         "Inbox": "收件箱",
@@ -26317,17 +26442,52 @@ I18N["zh-CN"]["orgs/settings/custom-properties"] = { // 组织设置 - 自定义
     },
 };
 
-I18N["zh-CN"]["orgs/settings/issue-fields"] = { // 组织设置 - 议题字段
-    "static": { // 静态翻译
-        ...I18N["zh-CN"]["orgs-settings-menu"]["static"],
-
-        "Issue Fields": "议题字段",
-        "Manage issue fields for an organization.": "管理组织的议题字段。",
-        "Issue fields": "议题字段",
+I18N["zh-CN"]["settings/issue-types"] = { // 个人设置 - 议题类型
+    "static": {
+        ...I18N["zh-CN"]["settings-menu"]["static"],
+        "Issue types": "议题类型",
+        "Create new type": "新建议题类型",
+        "Type name": "类型名称",
+        "Open type options": "打开类型选项",
+        "Pinned issue fields": "已固定的议题字段",
+        "Issues without a type": "无类型的议题",
     },
-    "regexp": [ // 正则翻译
-        ...I18N["zh-CN"]["orgs-public"]["regexp"],
-    ],
+    "title": {
+        "static": {
+            "Issue types": "议题类型",
+        },
+    },
+};
+
+I18N["zh-CN"]["orgs/settings/issue-types"] = {
+    ...I18N["zh-CN"]["settings/issue-types"],
+    "static": {
+        ...I18N["zh-CN"]["settings/issue-types"]["static"],
+        ...I18N["zh-CN"]["orgs-settings-menu"]["static"],
+    },
+};
+
+I18N["zh-CN"]["settings/issue-fields"] = { // 个人设置 - 议题字段
+    "static": {
+        ...I18N["zh-CN"]["settings-menu"]["static"],
+        "Issue Fields": "议题字段",
+        "Issue fields": "议题字段",
+        "New field": "新建字段",
+        "Field name": "字段名称",
+        "Field type": "字段类型",
+        "Add option": "添加选项",
+        "Edit option": "编辑选项",
+        "Field Visibility": "字段可见性",
+        "Pin to types": "固定到议题类型",
+        "Issues without a type": "无类型的议题",
+        "Save field": "保存字段",
+        "Single-select": "单选",
+        "Multi-select": "多选",
+        "Effort": "工作量",
+        "Start date": "开始日期",
+        "Target date": "目标日期",
+        "Restricted": "受限",
+    },
     "title": {
         "static": {
             "Issue Fields": "议题字段",
@@ -26336,9 +26496,35 @@ I18N["zh-CN"]["orgs/settings/issue-fields"] = { // 组织设置 - 议题字段
     },
 };
 
+I18N["zh-CN"]["orgs/settings/issue-fields"] = { // 组织设置 - 议题字段
+    ...I18N["zh-CN"]["settings/issue-fields"],
+    "static": { // 静态翻译
+        ...I18N["zh-CN"]["settings/issue-fields"]["static"],
+        ...I18N["zh-CN"]["orgs-settings-menu"]["static"],
+
+        "Manage issue fields for an organization.": "管理组织的议题字段。",
+    },
+    "regexp": [ // 正则翻译
+        ...I18N["zh-CN"]["orgs-public"]["regexp"],
+    ],
+};
+
 I18N["zh-CN"]["orgs/settings/copilot"] = {  // 组织设置 - GitHub Copilot
     "static": { // 静态翻译
         ...I18N["zh-CN"]["orgs-settings-menu"]["static"],
+
+        // 组织级代码审查策略
+        "Adaptive": "自适应",
+        "Default review effort level": "默认审查力度",
+        "Maximum review effort": "最高审查力度",
+        "Choose how members with a Copilot license are billed": "选择有 Copilot 许可证的成员的计费方式",
+        "Default (Member)": "默认（使用成员额度）",
+        "Count Copilot approvals toward merge requirements": "将 Copilot 的批准计入合并要求",
+        "Let repositories decide": "由仓库管理员决定",
+        "Enable for selected repositories": "为选定的仓库启用",
+        "Dependency scans": "依赖项扫描",
+        "Dependency vulnerabilities": "依赖项漏洞",
+        "License compliance": "许可证合规性",
 
         // 组织设置 - GitHub Copilot /orgs/<org-login>/settings/copilot
             "The AI powered pair programmer for your organization. Once you complete onboarding, you’ll have the ability to manage policies and control which users or teams will have access to": "为您的组织提供人工智能助理程序员。完成入职后，您将能够管理策略并控制哪些用户或团队有权访问组织内的",
@@ -28821,6 +29007,32 @@ I18N["zh-CN"]["developer/register"] = { // 开发者注册
 I18N["zh-CN"]["features"] = {
     "static": {
         "The tools you need to build what you want.": "构建您想要的内容所需的工具。",
+        // 新版功能目录
+        "The tools you need to build what you want": "用合适的工具，构建你想要的软件",
+        "Explore the GitHub Platform": "探索 GitHub 平台",
+        "See GitHub Copilot": "了解 GitHub Copilot",
+        "Read the docs": "阅读文档",
+        "Charts and insights": "图表与洞察",
+        "Repository insights": "仓库洞察",
+        "GitHub Copilot app: from issue to merge": "GitHub Copilot 应用：从议题到合并",
+        "Download the app": "下载应用",
+        "Workflow templates": "工作流模板",
+        "GitHub-hosted runners": "GitHub 托管运行器",
+        "Self-hosted runners": "自托管运行器",
+        "Learn": "学习",
+        "Build": "开发",
+        "Support": "支持",
+        "Company": "公司",
+        "Integrations": "集成",
+        "Plan": "规划",
+        "Review": "审查",
+        "GitHub Features": "GitHub 功能",
+        "Ship": "交付",
+        "Stacked pull requests": "堆叠拉取请求",
+        "Security campaigns": "安全修复行动",
+        "Repository rules": "仓库规则",
+        "View pricing plans": "查看定价方案",
+
         // 看板
         "Experience AI": "体验 AI",
             "with Copilot Chat": "通过 Copilot",
@@ -29504,6 +29716,13 @@ I18N["zh-CN"]["repository/actions/metrics/performance"] = {
 
 I18N["zh-CN"]["copilot"] = {
     "static": {
+        // Copilot 自定义与连接器
+        "Customize": "自定义",
+        "Connectors": "连接器",
+        "Connect": "连接",
+        "Personal MCP server secrets": "个人 MCP 服务器机密",
+        "Add server": "添加服务器",
+
         // 错误
             "Conversation failed to load": "加载失败",
                 "Reload the page": "重载页面。",
