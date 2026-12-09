@@ -292,7 +292,7 @@ I18N.conf = {
             '.comment-body', '.js-preview-body',
             '.markdown-title',
             'span.ActionListItem-descriptionWrap',  // 顶部搜索栏 关键词
-            'CODE', 'SCRIPT', 'STYLE', 'LINK', 'IMG', 'MARKED-TEXT', 'PRE', 'KBD', 'SVG', 'MARK', // 特定元素标签
+            'CODE', 'SCRIPT', 'STYLE', 'LINK', 'MARKED-TEXT', 'PRE', 'KBD', 'SVG', 'MARK', // 特定元素标签
             '.highlight',
             '.notranslate',
             '[translate="no"]',
@@ -674,6 +674,8 @@ I18N["zh-CN"]["title"] = { // 标题翻译
 
 I18N["zh-CN"]["public"] = { // 公共区域翻译
     "static": { // 静态翻译
+        "Appearance settings": "外观设置",
+
         // 错误页面
             "Find code, projects, and people on GitHub:": "在 GitHub 上查找代码、项目和人员：",
             "Access has been restricted": "访问被限制",
@@ -8679,6 +8681,9 @@ I18N["zh-CN"]["settings/credentials"] = {   // 设置 - 凭证
 // 仓库相关==
 I18N["zh-CN"]["repository-public"] = { // 仓库 - 公共部分
     "static": { // 静态翻译
+        "Repository navigation": "仓库导航",
+        "Open more actions menu": "打开更多操作菜单",
+
         // 仓库页面 /<user-name>/<repo-name>/
             // 被 GitHub 官方禁用
             "This repository has been disabled.": "此仓库已被禁用。",
@@ -10461,6 +10466,8 @@ I18N["zh-CN"]["repository/pull_issue_public"] = { // 仓库 - 议题和拉取请
 
 I18N["zh-CN"]["repository/issues"] = { // 仓库 - 议题页面
     "static": { // 静态翻译
+        "Change the issues type filter": "更改议题类型筛选条件",
+
         ...I18N["zh-CN"]["repository-public"]["static"],
         ...I18N["zh-CN"]["repository/pull_issue_public"]["static"],
 
@@ -11275,6 +11282,7 @@ I18N["zh-CN"]["repository/issues"] = { // 仓库 - 议题页面
 
     },
     "regexp": [ // 正则翻译
+        [/^Filter by author (\S+)$/, "按作者 $1 筛选"],
         [/Want to contribute to ([^ ]+)\?/, "想为 $1 做贡献？"],
         [/Awaiting requested review from ([^ ]+)/, "正在等待 $1 应请求进行审查"],
         [/([\d,]+) Open/, "$1 打开"],
@@ -11446,6 +11454,9 @@ I18N["zh-CN"]["repository/pulls"] = { // 仓库 - 拉取请求页面
 
 I18N["zh-CN"]["repository/pull"] = { // 仓库 - 某个拉取请求页面
     "static": { // 静态翻译
+        "No description provided.": "未提供描述。",
+        "All reactions": "所有表情回应",
+
         ...I18N["zh-CN"]["repository-public"]["static"],
         ...I18N["zh-CN"]["repository/pull_issue_public"]["static"],
 
@@ -12491,6 +12502,7 @@ I18N["zh-CN"]["repository/pull"] = { // 仓库 - 某个拉取请求页面
 
     },
     "regexp": [ // 正则翻译
+        [/^([\d,]+) similar comments?$/, "$1 条相似评论"],
         [/The (\d+) commits? from this branch will be rebased and added to the base branch./, "该分支的 $1 次提交将变基并添加到基本分支。"],
         [/([^ ]+):([^ ]+)% was force-pushed and no longer has any new commits./, "$1:$2 分支被强制推送，现在没有新的提交。"], // 放这里是因为跟现有词条冲突
         [/(\d+) pending reviews?/, "$1 名待审者"],
@@ -13523,6 +13535,9 @@ I18N["zh-CN"]["repository/blame"] = I18N["zh-CN"]["repository/blob"];
 
 I18N["zh-CN"]["repository/discussions"] = { // 讨论页面
     "static": { // 静态翻译
+        "Pinned Discussions": "置顶讨论",
+        "Sort by: Latest activity": "排序依据：最近活动",
+
         ...I18N["zh-CN"]["repository-public"]["static"],
         ...I18N["zh-CN"]["orgs-public"]["static"],
 
@@ -14107,10 +14122,13 @@ I18N["zh-CN"]["repository/discussions"] = { // 讨论页面
         ],
     },
 };
-I18N["zh-CN"]["repository/orgs/discussions"] = I18N["zh-CN"]["repository/discussions"] ;
+I18N["zh-CN"]["orgs/discussions"] = I18N["zh-CN"]["repository/discussions"];
 
 I18N["zh-CN"]["repository/actions"] = { // 仓库 - 操作页面
     "static": { // 静态翻译
+        "Search runs": "搜索运行记录",
+        "currently running:": "当前正在运行：",
+
         ...I18N["zh-CN"]["repository-public"]["static"],
 
         // 顶部提示
@@ -14626,6 +14644,7 @@ I18N["zh-CN"]["repository/actions"] = { // 仓库 - 操作页面
                 "Copy permalink": "复制永久链接",
     },
     "regexp": [ // 正则翻译
+        [/^More actions for workflow run (\d+)$/, "工作流运行 $1 的更多操作"],
         ...I18N["zh-CN"]["repository-public"]["regexp"],
         [/^([^\s]+) \(default\)$/, "$1（默认）"],
         [/^Auto-refresh: (\d+)(s|m)$/, (match, count, unit) => `自动刷新：${count} ${unit === "s" ? "秒" : "分钟"}`],
@@ -15661,6 +15680,10 @@ I18N["zh-CN"]["repository/activity"] = { // 仓库 - 活动页面
 
 I18N["zh-CN"]["repository/releases"] = { // 仓库 - 发行版页面
     "static": { // 静态翻译
+        "On this page": "本页目录",
+        "Collapse sidebar": "收起侧边栏",
+        "No results found": "未找到结果",
+
         ...I18N["zh-CN"]["repository-public"]["static"],
 
         // 发行版 页面 /<user-name>/<repo-name>/releases
@@ -16817,6 +16840,7 @@ I18N["zh-CN"]["repository/security"] = { // 仓库 - 安全页面
             "Dependabot language support": "Dependabot 语言支持",
     },
     "regexp": [ // 正则翻译
+        [/^Learn more about advisories related to ([\w.-]+\/[\w.-]+) in the$/, "要了解 $1 的相关安全公告，请查阅"],
         ...I18N["zh-CN"]["repository-public"]["regexp"],
         [/^Security: ([^\s/]+\/[^\s/]+)$/, "安全：$1"],
         [/([\d,]+) Triages?/, "$1 分类"],
@@ -21165,6 +21189,34 @@ I18N["zh-CN"]["repository/codespaces"] = { // 仓库 - 内容举报 /<user-name>
 
 I18N["zh-CN"]["homepage"] = { // 未登录的首页
     "static": { // 静态翻译
+        "Copilot reviews proposed code changes.": "Copilot 会审查拟议的代码更改。",
+        "developers building on GitHub": "位开发者在 GitHub 上构建项目",
+        "repositories created every minute": "个仓库每分钟创建",
+        "pull requests merged each month": "个拉取请求每月合并",
+        "A pull request with a merge stack": "包含合并堆栈的拉取请求",
+        "GitHub Copilot working with repository context": "GitHub Copilot 使用仓库上下文开展工作",
+        "A successful GitHub Actions workflow": "运行成功的 GitHub Actions 工作流",
+        "A code quality autofix suggestion": "一条代码质量自动修复建议",
+        "A code injection security alert": "一条代码注入安全警报",
+        "A leaked password security alert": "一条密码泄漏安全警报",
+        "A GitHub Codespaces environment selector": "GitHub Codespaces 环境选择器",
+        "Explore Codespaces": "探索 Codespaces",
+        "Whatever you're building, you can build it on GitHub": "无论你想构建什么，都可以在 GitHub 上实现",
+        "Start Enterprise free trial": "开始免费试用企业版",
+        "public and open source repositories": "个公开和开源仓库",
+        "of the Fortune 100 uses GitHub": "的《财富》美国百强企业使用 GitHub",
+        "with GitHub Copilot": "借助 GitHub Copilot",
+        "Built with GitHub": "使用 GitHub 构建",
+        "Join the world's largest developer community": "加入全球最大的开发者社区",
+        "Every project adds something new to the community. Explore what developers are building across GitHub, then create an account and contribute your own.": "每个项目都为社区带来新东西。探索开发者在 GitHub 上构建的项目，再注册账号分享你自己的项目。",
+        "pull request from": "拉取请求来自",
+        "repo starred by": "添加仓库星标的用户",
+        "branch merged from": "分支合并来自",
+        "push from": "推送来自",
+        "repo forked from": "仓库复刻来自",
+        "Mercado Libre cuts coding time by 50%with GitHub Copilot": "Mercado Libre 借助 GitHub Copilot 将编程耗时缩短 50%",
+        "Mercado Libre cuts coding time by 50% with GitHub Copilot": "Mercado Libre 借助 GitHub Copilot 将编程耗时缩短 50%",
+
         //"GitHub Copilot is now available for free.": "免费使用 GitHub Copilot。",
         //"Let’s build from here": "让我们从这里开始",
         //"The world’s leading AI-powered developer platform.": "全球领先的人工智能开发者平台。",
@@ -21367,6 +21419,15 @@ I18N["zh-CN"]["homepage"] = { // 未登录的首页
 
     },
     "regexp": [ // 正则翻译
+        [/^([\d,.]+[KM]?\+?) developers building on GitHub$/i, "$1 位开发者在 GitHub 上构建项目"],
+        [/^([\d,.]+[KM]?\+?) repositories created every minute$/i, "每分钟创建 $1 个仓库"],
+        [/^([\d,.]+[KM]?\+?) pull requests merged each month$/i, "每月合并 $1 个拉取请求"],
+        [/^([\d,]+) new stars? this week$/, "本周新增 $1 个星标"],
+        [/^pull request from ([\w-]+)$/, "拉取请求来自 $1"],
+        [/^repo starred by ([\w-]+)$/, "$1 为仓库添加了星标"],
+        [/^branch merged from ([\w-]+)$/, "分支合并来自 $1"],
+        [/^push from ([\w-]+)$/, "推送来自 $1"],
+        [/^repo forked from ([\w-]+)$/, "仓库复刻来自 $1"],
     ],
     "title": {
         "static": {
@@ -21379,6 +21440,7 @@ I18N["zh-CN"]["home"] = I18N["zh-CN"]["homepage"];
 
 I18N["zh-CN"]["session-authentication"] = { // 登录页 包含(/login, /session, /sessions/two-factor, sessions/recovery, /sessions/recovery/token, /password_reset等)
     "static": { // 静态翻译
+        "Sign in with a passkey": "使用通行密钥登录",
 
         // 登录页 https://github.com/login
             "Your account was created successfully. Please sign in to continue": "您的账户创建成功，请继续登录",
@@ -21837,6 +21899,15 @@ I18N["zh-CN"].password_reset = I18N["zh-CN"]["session-authentication"];
 
 I18N["zh-CN"]["signup"] = { // 注册页
     "static": { // 静态翻译
+        "No results found": "未找到结果",
+        "Verify your account": "验证你的账号",
+        "Waiting for verification.": "正在等待验证。",
+        "Account verification.": "账号验证。",
+        "We'll occasionally send you account-related emails.": "我们会不定期向你发送账号相关邮件。",
+        "Account verification": "账号验证",
+
+        "GitHub Mascots Mona, Copilot, and a rubber duck floating together.": "GitHub 吉祥物 Mona、Copilot 和一只橡皮鸭一起漂浮。",
+
         "Create your free account": "创建免费账户",
             "Explore GitHub's core features for individuals and organizations.": "探索 GitHub 为个人及组织提供的核心功能。",
             "See what's included": "包含内容",
@@ -22864,6 +22935,10 @@ I18N["zh-CN"]["repos"] = {
 
 I18N["zh-CN"]["search"] = { // 搜索页面
     "static": { // 静态翻译
+        "Tip": "提示",
+        "use our": "，请使用",
+        ", use our": "，请使用",
+
         "More than": "多余",
         "ms": "毫秒", // 时间，前面"结果"走正则匹配
         "s": "秒", // 同上
@@ -23656,6 +23731,10 @@ I18N["zh-CN"]["login/oauth"] = { // 应用授权
 
 I18N["zh-CN"]["explore"] = { // 探索页面
     "static": { // 静态翻译
+        "Open Source Fridays": "开源星期五",
+        "Discover the world of open source with Open Source Friday": "与「开源星期五」一起探索开源世界",
+        "Discover how your favorite open source projects are created. Live coding and technical insights from the maintainers themselves.": "了解你喜爱的开源项目如何诞生，观看维护者现场编程并分享技术见解。",
+        "YouTube video player": "YouTube 视频播放器",
 
         // github.com/explore
             "Explore": "探索",
@@ -23808,6 +23887,13 @@ I18N["zh-CN"]["topics"] = { // 探索-->主题页面
 
 I18N["zh-CN"]["trending"] = { // 热门页面
     "static": { // 静态翻译
+        "Date range: This week": "日期范围：本周",
+        "Date range: This month": "日期范围：本月",
+
+        "Spoken Language: Any": "使用语言：不限",
+        "Language: Any": "编程语言：不限",
+        "Date range: Today": "日期范围：今天",
+
         "Explore": "探索",
         "Topics": "主题",
         "Trending": "热门",
@@ -30895,6 +30981,7 @@ I18N["zh-CN"]["repository/agents"] = {
         'No releases published': '尚未发布版本', 'No packages published': '尚未发布软件包',
         'Yesterday': '昨天'
     };
+    const navigationLabels = {Learn: '学习', Build: '开发'};
     const countRules = [
         [/^([\d,]+) branch(?:es)?$/i, '$1 个分支'], [/^([\d,]+) tags?$/i, '$1 个标签'],
         [/^([\d,]+) commits?$/i, '$1 次提交'], [/^([\d,.]+[km]?) stars?$/i, '$1 个星标'],
@@ -30918,11 +31005,11 @@ I18N["zh-CN"]["repository/agents"] = {
         ['is:issue state:closed', '已关闭的议题']
     ]);
     let timer = 0, titleDirty = false;
-    const attributes = ['placeholder', 'data-placeholder', 'aria-placeholder', 'aria-label', 'title', 'data-confirm', 'data-confirm-text',
+    const attributes = ['placeholder', 'data-placeholder', 'aria-placeholder', 'aria-label', 'title', 'alt', 'data-confirm', 'data-confirm-text',
         'data-confirm-cancel-text', 'cancel-confirm-text', 'data-disable-with', 'data-visible-text', 'label', 'value'];
-    // Do not blanket-ignore the React header or the shared Primer portal.
+    // Keep the navigation, search controls and dialogs translatable.
     const excludedIgnores = new Set(['header.GlobalNav', 'header.GlobalNav [class*="Search-module__"]',
-        '#__primerPortalRoot__', 'input', 'textarea']);
+        '#__primerPortalRoot__', 'qbsearch-input', 'input', 'textarea']);
     // Editable text stays untouched; the editor's own UI attributes may be localized.
     const editableSelector = 'textarea, [contenteditable]:not([contenteditable="false"])';
     const textOnlyIgnores = new Set(['textarea', '[contenteditable=""]', '[contenteditable="true"]',
@@ -31000,6 +31087,8 @@ I18N["zh-CN"]["repository/agents"] = {
         const rules = [...(conf.ignoreSelectorPage?.['*'] || []),
             ...(conf.ignoreSelectorPage?.[page] || [])].filter(s => !excludedIgnores.has(s)
                 && s !== 'tr.react-directory-row' && !(page === 'repository' && s === 'li.mt-2'));
+        // Localize image descriptions on the public homepage and sign-up page.
+        if (page !== 'homepage' && page !== 'signup') rules.push('img');
         // Validate separately so one outdated selector cannot stop the translator.
         const validIgnores = [...new Set([...protectedSelectors, ...rules])].filter(s => {
             try { document.querySelector(s); return true; } catch { return false; }
@@ -31026,7 +31115,9 @@ I18N["zh-CN"]["repository/agents"] = {
         // In issue controls, "React" is an action. Elsewhere it may be the framework name.
         const isReactionAction = page === 'repository/issues' && key === 'React'
             && element?.closest('tool-tip, [role="tooltip"], [data-component="Tooltip"], button:has(.octicon-smiley)');
-        let value = isReactionAction ? '添加表情回应' : cache.get(key);
+        const navigationLabel = Object.hasOwn(navigationLabels, key) && element?.closest('header')
+            ? navigationLabels[key] : undefined;
+        let value = isReactionAction ? '添加表情回应' : navigationLabel ?? cache.get(key);
         if (value === undefined) {
             value = Object.hasOwn(staticDict, key) ? staticDict[key] : key;
             if (value === key && regexEnabled) value = replaceByRules(key, regexRules);
@@ -31063,6 +31154,7 @@ I18N["zh-CN"]["repository/agents"] = {
             if (!el.hasAttribute(name)) continue;
             if (name === 'value' && !(el.tagName === 'INPUT' && /^(button|submit|reset)$/.test(el.type))) continue;
             if (name === 'label' && el.tagName !== 'OPTGROUP') continue;
+            if (name === 'alt' && el.tagName !== 'IMG') continue;
             write(el, name, translate(el.getAttribute(name), el), true);
         }
     }
