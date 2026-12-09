@@ -674,6 +674,29 @@ I18N["zh-CN"]["title"] = { // 标题翻译
 
 I18N["zh-CN"]["public"] = { // 公共区域翻译
     "static": { // 静态翻译
+        // 全局搜索弹窗
+        "Saved searches": "已保存的搜索",
+        "Create saved search": "保存搜索条件",
+        "Use saved searches to filter your results more quickly": "使用已保存的搜索快速筛选结果",
+        "Query": "查询条件",
+        "To see all available qualifiers, see our": "要查看所有可用的限定符，请参阅",
+        "Provide feedback": "提供反馈",
+        "We read every piece of feedback, and take your input very seriously.": "我们会认真阅读每条反馈。",
+        "Include my email address so I can be contacted": "附上我的电子邮件地址，以便 GitHub 联系我",
+        "Submit feedback": "提交反馈",
+
+        "Unstar this repository?": "取消此仓库的星标？",
+        "取消标星 this repository?": "取消此仓库的星标？",
+        "Close Dialog": "关闭对话框",
+        "Close dialog": "关闭对话框",
+        "Dismiss alert": "关闭提示",
+        "Resetting focus": "正在恢复焦点",
+        "Sorry, something went wrong.": "抱歉，出了点问题。",
+        "There was an error while loading. Please reload this page.": "加载时出错，请刷新页面。",
+        "No labels found. Sorry about that.": "未找到标签。",
+        "Use alt + click/return to exclude labels.": "按住 Alt 单击或按回车键即可排除标签。",
+        "to exclude labels.": "即可排除标签。",
+
         "Appearance settings": "外观设置",
 
         // 错误页面
@@ -1978,6 +2001,7 @@ I18N["zh-CN"]["public"] = { // 公共区域翻译
 
     },
     "regexp": [ // 正则翻译
+        [/^This will remove ([\w.-]+\/[\w.-]+) from the ([\d,]+) lists? that it['’]s been added to\.$/, "这将把 $1 从已加入的 $2 个清单中移除。"],
         [/^Settings: ([^\s/]+\/[^\s/]+)$/, "设置：$1"],
         [/^([\d,]+) repositor(?:y|ies) found$/, "找到 $1 个仓库"],
         [/^(\d+) characters? remaining$/, "还可输入 $1 个字符"],
@@ -8681,6 +8705,9 @@ I18N["zh-CN"]["settings/credentials"] = {   // 设置 - 凭证
 // 仓库相关==
 I18N["zh-CN"]["repository-public"] = { // 仓库 - 公共部分
     "static": { // 静态翻译
+        "Search branches": "搜索分支",
+        "Copy URL to clipboard": "复制链接到剪贴板",
+
         "Repository navigation": "仓库导航",
         "Open more actions menu": "打开更多操作菜单",
 
@@ -11454,6 +11481,13 @@ I18N["zh-CN"]["repository/pulls"] = { // 仓库 - 拉取请求页面
 
 I18N["zh-CN"]["repository/pull"] = { // 仓库 - 某个拉取请求页面
     "static": { // 静态翻译
+        "Suggestions cannot be applied while the pull request is closed.": "拉取请求已关闭，无法应用建议。",
+        "Suggestions cannot be applied while viewing a subset of changes.": "仅查看部分变更时无法应用建议。",
+        "Suggestions cannot be applied on multi-line comments.": "多行评论中的建议无法应用。",
+        "Suggestions cannot be applied while the pull request is queued to merge.": "拉取请求正在排队等待合并，无法应用建议。",
+        "Suggestion cannot be applied right now.": "暂时无法应用此建议。",
+        "Please check back later.": "请稍后查看。",
+
         "No description provided.": "未提供描述。",
         "All reactions": "所有表情回应",
 
@@ -12655,6 +12689,9 @@ I18N["zh-CN"]["repository/pull"] = { // 仓库 - 某个拉取请求页面
 
 I18N["zh-CN"]["repository/compare"] = { // 仓库 - 比较并创建拉取请求
     "static": { // 静态翻译
+        "Failed to load repositories. Confirm that selected base ref is valid, then try again.": "无法加载仓库。请确认所选基准引用有效后重试。",
+        "Failed to load repositories. Confirm that selected head ref is valid, then try again.": "无法加载仓库。请确认所选对比引用有效后重试。",
+
         ...I18N["zh-CN"]["repository-public"]["static"],
 
         // 变更比较 页面 /<user-name>/<repo-name>/compare@
@@ -14126,6 +14163,8 @@ I18N["zh-CN"]["orgs/discussions"] = I18N["zh-CN"]["repository/discussions"];
 
 I18N["zh-CN"]["repository/actions"] = { // 仓库 - 操作页面
     "static": { // 静态翻译
+        "Enable debug logging": "启用调试日志",
+
         "Search runs": "搜索运行记录",
         "currently running:": "当前正在运行：",
 
@@ -15680,6 +15719,8 @@ I18N["zh-CN"]["repository/activity"] = { // 仓库 - 活动页面
 
 I18N["zh-CN"]["repository/releases"] = { // 仓库 - 发行版页面
     "static": { // 静态翻译
+        "Filter": "筛选",
+
         "On this page": "本页目录",
         "Collapse sidebar": "收起侧边栏",
         "No results found": "未找到结果",
@@ -18003,8 +18044,21 @@ I18N["zh-CN"]["repository-settings-menu"] = { // 仓库设置公共部分
     ],
 };
 
+I18N["zh-CN"]["repository-transfer-dialog"] = {
+    "static": {
+        "New owner": "新所有者",
+        "Select one of my organizations": "选择我的一个组织",
+        "Choose an owner": "选择所有者",
+        "Specify an organization or username": "指定组织或用户名",
+        "Type REPOSITORY NAME to confirm": "输入仓库名称以确认",
+        "I understand, transfer this repository": "我已了解后果，转移此仓库",
+        "I understand, transfer this repository.": "我已了解后果，转移此仓库",
+    },
+};
+
 I18N["zh-CN"]["repository/settings"] = { // 仓库设置 - 通常 /<user-name>/<repo-name>/settings
     "static": { // 静态翻译
+        ...I18N["zh-CN"]["repository-transfer-dialog"]["static"],
         ...I18N["zh-CN"]["repository-public"]["static"],
         ...I18N["zh-CN"]["repository-settings-menu"]["static"],
 
@@ -18337,7 +18391,7 @@ I18N["zh-CN"]["repository/settings"] = { // 仓库设置 - 通常 /<user-name>/<
             "Releases": "发行版",
             "Milestones": "里程碑",
             "Past due by": "已经过期于",
-            "Security features will become available:": "安全功能将不可用：",
+            "Security features will become available:": "以下安全功能将恢复可用：",
             "I understand the consequences, unarchive this repository": "我明白后果，依然解除该仓库存档",
 
             "Delete this repository": "删除仓库",
@@ -21012,6 +21066,7 @@ I18N["zh-CN"]["repository/settings/key_links"] = { // 仓库设置 - 自动链�
 
 I18N["zh-CN"]["repository/transfer"] = { // 转让仓库
     "static": { // 静态翻译
+        ...I18N["zh-CN"]["repository-transfer-dialog"]["static"],
 
         // 转让仓库 /<user-name>/<repo-name>/transfer
             "Transfer this repository to another user or to an organization where you have the ability to create repositories.": "将该仓库转让给另一位用户或一个您可以创建仓库的组织。",
@@ -21024,11 +21079,7 @@ I18N["zh-CN"]["repository/transfer"] = { // 转让仓库
             "are": " ",
             "is": " ",
             "that may be affected by this transfer.": "可能受到这次转让的影响。",
-            "New owner": "新所有者",
-            "Select one of my organizations": "选择一个我的组织",
-            "Choose an owner": "选择所有者",
             "Filter…": "筛选…",
-            "Specify an organization or username": "指定组织或用户名",
             "Repository name": "仓库名",
                 "Checking availability…": "检查可用性…",
                 "The repository": "仓库",
@@ -21071,7 +21122,6 @@ I18N["zh-CN"]["repository/transfer"] = { // 转让仓库
             "Warning: This is a potentially destructive action.": "警告：这是一个潜在的破坏性行为。",
 
             "to confirm.": "进行确认。",
-            "I understand, transfer this repository.": "我明白了，依然转让该仓库。",
 
     },
     "regexp": [ // 正则翻译
@@ -23116,11 +23166,7 @@ I18N["zh-CN"]["search"] = { // 搜索页面
             "posted": "发布于", // &type=discussions
 
             // 保存对话框
-            "Create saved search": "创建保存的搜索",
-                "Use saved searches to filter your results more quickly": "使用保存的搜索更快地筛选结果",
                 "Name": "名称",
-                "Query": "询问",
-                "To see all available qualifiers, see our": "要查看所有可用的限定符，请参阅我们的",
                 "documentation": "文档",
 
                 "Name has already been taken": "名称被占用",
@@ -23141,10 +23187,6 @@ I18N["zh-CN"]["search"] = { // 搜索页面
                     "How can we improve search?": "我们如何改进搜索？",
                     "Give feedback": "提供反馈意见",
                         // 对话框
-                        "Provide feedback": "提供反馈",
-                            "We read every piece of feedback, and take your input very seriously.": "我们认真阅读每一份反馈意见，并非常重视您的建议。",
-                            "Include my email address so I can be contacted": "附上我的电子邮件地址以便于联系",
-                            "Submit feedback": "提交",
 
             // &type=code
                 // [/Show ([\d,]+) more matches?/, "显示更多 $1 处匹配"],
@@ -23237,8 +23279,6 @@ I18N["zh-CN"]["search"] = { // 搜索页面
                 "File paths matching:": "文件路径匹配：",
 
                 "Note that you'll have to escape any slashes in the regex. For more information, see our": "注意，您必须在 正则中转义任何斜线。更多信息，请参阅我们的",
-
-            "Saved searches": "保存搜索",
                 "Always searching within the same organization or set of repositories? Try constructing a query and click the save button in the top right corner.": "总是在同一个组织或一组仓库中搜索？请尝试创建一个查询，然后点击右上角的保存按钮。",
 
             "You could try an": "您可以尝试",
@@ -30981,6 +31021,13 @@ I18N["zh-CN"]["repository/agents"] = {
         'No releases published': '尚未发布版本', 'No packages published': '尚未发布软件包',
         'Yesterday': '昨天'
     };
+    const dialogSelector = 'dialog, details-dialog, [role="dialog"], [role="alertdialog"]';
+    const unstarDescriptionFragments = [
+        [/^This will remove$/, '这将把'],
+        [/^from the$/, '从已加入的'],
+        [/^from the ([\d,]+) lists? that it['’]s been added to\.$/, '从已加入的 $1 个清单中移除。'],
+        [/^lists? that it['’]s been added to\.$/, '个清单中移除。']
+    ];
     const navigationLabels = {Learn: '学习', Build: '开发'};
     const countRules = [
         [/^([\d,]+) branch(?:es)?$/i, '$1 个分支'], [/^([\d,]+) tags?$/i, '$1 个标签'],
@@ -31109,6 +31156,26 @@ I18N["zh-CN"]["repository/agents"] = {
         return text;
     }
 
+    function translateUnstarDialog(key, element) {
+        if (!element) return;
+        const isConfirmLabel = (key === 'Unstar' || key === 'Starred')
+            && element.closest('button, input[type="submit"], [role="button"]');
+        const isDescriptionFragment = regexEnabled && /^(?:This will remove$|from the\b|lists? that it['’]s)/.test(key);
+        if (!isConfirmLabel && !isDescriptionFragment) return;
+        const value = isConfirmLabel ? '取消星标' : replaceByRules(key, unstarDescriptionFragments);
+        if (value === key) return;
+        const dialog = element.closest(dialogSelector);
+        if (!dialog) return;
+        // React may render the repository name and list count as separate nodes.
+        const titleId = dialog.getAttribute('aria-labelledby');
+        const title = (titleId && document.getElementById(titleId)?.textContent)
+            || dialog.getAttribute('aria-label')
+            || dialog.querySelector('h1, h2, h3, [role="heading"]')?.textContent;
+        if (/^(?:Unstar this repository\?|取消此仓库的星标？|取消标星 this repository\?)$/.test(title?.trim().replace(/\s+/g, ' '))) {
+            return value;
+        }
+    }
+
     function translate(text, element) {
         if (typeof text !== 'string' || text.length > 1000 || !/[a-zA-Z]/.test(text)) return text;
         const trimmed = text.trim(), key = trimmed.replace(/\s+/g, ' ');
@@ -31117,7 +31184,12 @@ I18N["zh-CN"]["repository/agents"] = {
             && element?.closest('tool-tip, [role="tooltip"], [data-component="Tooltip"], button:has(.octicon-smiley)');
         const navigationLabel = Object.hasOwn(navigationLabels, key) && element?.closest('header')
             ? navigationLabels[key] : undefined;
-        let value = isReactionAction ? '添加表情回应' : navigationLabel ?? cache.get(key);
+        const dialogText = key === 'OK' && element?.closest(dialogSelector)
+            ? '确定' : translateUnstarDialog(key, element);
+        const isLabelFilterHint = key === 'Use' && element?.textContent?.includes('to exclude labels.');
+        let value = isReactionAction ? '添加表情回应'
+            : isLabelFilterHint ? '按住'
+            : dialogText ?? navigationLabel ?? cache.get(key);
         if (value === undefined) {
             value = Object.hasOwn(staticDict, key) ? staticDict[key] : key;
             if (value === key && regexEnabled) value = replaceByRules(key, regexRules);
