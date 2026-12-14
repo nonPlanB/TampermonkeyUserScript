@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         GitHub 汉化
 // @namespace    https://github.com/nonPlanB/TampermonkeyUserScript
-// @version      2.0.1-local.20261105
-// @description  修复新版仓库及首页动态翻译、输入框提示和侧栏漏译；内置简体词库，保留代码与用户内容。
+// @version      2.0.5-local.20261214
+// @description  补充新版 GitHub 产品页、定价页和公共界面汉化；内置简体词库，保留代码与用户内容。
 // @author       nonPlanB
 // @homepageURL  https://github.com/nonPlanB/TampermonkeyUserScript
 // @supportURL   https://github.com/nonPlanB/TampermonkeyUserScript/issues
@@ -74,7 +74,7 @@ I18N.conf = {
      * 导入仓库 /new/import
      * ...
      */
-    rePagePath: /^\/($|home|dashboard|feed|copilot|spark|signup|account_verifications|login\/oauth|login|logout|sessions?|password_reset|orgs|explore|topics|notifications\/subscriptions|notifications|watching|stars|issues|pulls|repos|search|trending|showcases|new\/(import|project)|new|import|settings\/(profile|admin|appearance|accessibility|notifications|billing|emails|security_analysis|security-log|security|auth|sessions|keys|ssh|gpg|organizations|enterprises|blocked_users|interaction_limits|code_review_limits|repositories|issue-types|issue-fields|codespaces|models|codespaces\/allow_permissions|deleted_repositories|packages|copilot|pages|replies|installations|apps\/authorizations|reminders|sponsors-log|apps|(?:personal-access-|)tokens|developers|applications\/new|applications|connections\/applications|education\/benefits|credentials)|settings|installations\/new|marketplace|apps|account\/(organizations\/new|choose|upgrade|billing\/history)|projects|redeem|discussions|collections|sponsors|sponsoring|github-copilot\/(signup|free_signup|code-review-waitlist|pro)|codespaces|developer\/register|features|security|sitemap|education|mcp)|^\/users\/[^\/]+\/(projects|packages|succession\/invitation)/,
+    rePagePath: /^\/($|home|dashboard|feed|copilot|spark|signup|account_verifications|login\/oauth|login|logout|sessions?|password_reset|orgs|explore|topics|notifications\/subscriptions|notifications|watching|stars|issues|pulls|repos|search|trending|showcases|new\/(import|project)|new|import|settings\/(profile|admin|appearance|accessibility|notifications|billing|emails|security_analysis|security-log|security|auth|sessions|keys|ssh|gpg|organizations|enterprises|blocked_users|interaction_limits|code_review_limits|repositories|issue-types|issue-fields|codespaces|models|codespaces\/allow_permissions|deleted_repositories|packages|copilot|pages|replies|installations|apps\/authorizations|reminders|sponsors-log|apps|(?:personal-access-|)tokens|developers|applications\/new|applications|connections\/applications|education\/benefits|credentials)|settings|installations\/new|marketplace|apps|account\/(organizations\/new|choose|upgrade|billing\/history)|projects|redeem|discussions|collections|sponsors|sponsoring|github-copilot\/(signup|free_signup|code-review-waitlist|pro)|codespaces|developer\/register|features|pricing|security|sitemap|education|mcp)|^\/users\/[^\/]+\/(projects|packages|succession\/invitation)/,
 
     // 仓库路径
     rePagePathRepo: /^\/[^\/]+\/[^\/]+\/(issues|pulls|pull|tree|watchers|stargazers|new|edit|delete|upload|find|models|wiki|branches|discussions|activity|rules|releases|packages|tags|labels|milestones?|compare|commit|blob|blame|actions(\/metrics\/(usage|performance))?|runs|deployments|security|pulse|community|forks|fork|import|graphs\/(contributors|community|traffic|commit-activity|code-frequency)|network$|network\/(dependencies|dependents|updates|members)|settings\/(access|code_review_limits|interaction_limits|branches|branch_protection_rules|tag_protection|rules|actions|models\/access-policy|hooks|copilot\/(code_review|coding_agent|internet_access|mcp)|suggestions|environments|codespaces|pages|security_analysis|dependabot_rules|keys|secrets|variables|installations|notifications|key_links)|settings|transfer|projects\/new|projects|pkgs|contribute|subscription|invitations|codespaces|attestations|custom-properties|reported_content|agents|tasks)/,
@@ -881,6 +881,8 @@ I18N["zh-CN"]["public"] = { // 公共区域翻译
         "Learn & Connect": "学习与交流",
         "Resource center": "资源中心",
         "Community Forum": "社区论坛",
+        "Your source for the latest features, improvements, and fixes across GitHub products, all in one place.": "在一处查看 GitHub 各产品的最新功能、改进与修复。",
+        "The event for developers, by developers — talks, workshops, and what’s next for GitHub.": "由开发者为开发者举办的活动，涵盖演讲、实作工作坊和 GitHub 的未来动向。",
         "More items": "更多选项",
         "Code Security": "代码安全",
         "Secure": "安全防护",
@@ -1866,8 +1868,12 @@ I18N["zh-CN"]["public"] = { // 公共区域翻译
             "Send": "发送",
 
             "View token usage": "查看 Token 消耗",
-                "Included credits": "包含额度",
-                    "Learn more about Included credits": "了解有关包含额度的更多信息",
+                "Included credits": "套餐内额度",
+                    "Learn more about Included credits": "了解套餐内额度",
+                "Compute": "计算资源",
+                "Learn more about Compute": "了解计算资源",
+                "Included compute is shared by eligible GitHub-hosted runners and Sandbox, and resets monthly.": "符合条件的 GitHub 托管运行器和 Sandbox 共享套餐内的计算资源额度。额度每月重置。",
+                "Edit budget": "编辑预算",
                     "AI credits included with your plan, reset monthly. Enable additional usage to continue with pay-as-you-go credits once you run out of your included usage.": "套餐内包含的 AI 额度，每月重置。启用额外用量后，套餐内用量耗尽时可继续使用按量付费额度。",
                     "Included credits. AI credits included with your plan, reset monthly. Enable additional usage to continue with pay-as-you-go credits once you run out of your included usage.": "包含额度。套餐内包含的 AI 额度，每月重置。启用额外用量后，套餐内用量耗尽时可继续使用按量付费额度。",
                 "Resets": "重置于",
@@ -2022,6 +2028,10 @@ I18N["zh-CN"]["public"] = { // 公共区域翻译
         [/Agent: (.+)/, "智能体：$1"],
         [/Resets on /, "重置于 "],
         [/^AI credits$/, "AI 额度"],
+        [/^([\d,]+) \/ ([\d,]+) AI credits$/, "$1 / $2 AI 额度"],
+        [/^(\$[\d,.]+) used \/ (\$[\d,.]+) included$/, "已用 $1 / 套餐内 $2"],
+        [/^(\$[\d,.]+) used$/, "已用 $1"],
+        [/^(\$[\d,.]+) included$/, "套餐内 $1"],
 
         /**
          * 匹配时间格式
@@ -2317,10 +2327,48 @@ I18N["zh-CN"]["orgs-public"] = { // 组织公共部分
     ],
 };
 
+// 首页与 Copilot 页面共用的会话菜单
+const copilotComposer = {
+    "Ask anything or type @ to add context": "询问任何问题或输入 @ 来添加上下文",
+    "Ask anything. Type @ to attach references": "询问任何问题。输入 @ 可添加引用",
+    "Mode": "模式",
+    "Interactive": "交互模式",
+    "Step-by-step collaboration": "逐步协作",
+    "Plan": "规划模式",
+    "Plan first, execute when ready": "先制定计划，准备就绪后再执行",
+    "Autopilot": "自动模式",
+    "End-to-end execution without interruption": "全程自动执行，无需中途干预",
+    "Tool permissions": "工具权限",
+    "Always ask": "始终询问",
+    "Require approval for each request.": "每次请求都需要你批准。",
+    "Assisted": "辅助审批",
+    "Automatically approve tool requests that pass an LLM safety check. Ask otherwise.": "自动批准通过大语言模型安全检查的工具请求，其余请求会询问你。",
+    "Automatically approve tool requests that pass an LLM safety check.": "自动批准通过大语言模型安全检查的工具请求。",
+    "Ask otherwise.": "其余请求会询问你。",
+    "Allow all": "全部允许",
+    "Auto-approve all tool, path, and URL requests.": "自动批准所有工具调用、路径访问和网址访问请求。",
+
+    "Model": "模型",
+    "Upgrade to access more models.": "升级后可使用更多模型。",
+    "to access more models.": "即可使用更多模型。",
+    "Start a session": "启动会话",
+    "Search repositories...": "搜索仓库…",
+    "Search repositories…": "搜索仓库…",
+    "Ask anything across repositories": "跨仓库提问",
+    "Chat": "聊天",
+    "Chat (Personal)": "聊天（个人）",
+    "Work in a repository": "在仓库中工作",
+    "Environment": "运行环境",
+    "Cloud": "云端",
+    "NEW": "新功能",
+    "Remote": "远程",
+    "Upgrade to use Actions": "升级后可使用 GitHub Actions",
+    "to use Actions": "即可使用 GitHub Actions",
+};
+
 I18N["zh-CN"]["page-dashboard"] = { // 已登录的首页 - 仪表板（含组织）
     "static": { // 静态翻译
-        // 顶部 GPT 聊天窗口
-        "Ask anything or type @ to add context": "询问任何问题或输入 @ 来添加上下文",
+        ...copilotComposer,
         "Agent": "智能体",
         "Ask": "询问",
         "Send": "发送",
@@ -2331,7 +2379,6 @@ I18N["zh-CN"]["page-dashboard"] = { // 已登录的首页 - 仪表板（含组�
 
         // 智能体任务
             "Start an agent session to create new work or iterate on an existing project.": "启动智能体会话以新建工作或迭代现有项目。",
-            "Start a session": "启动一个会话",
 
         // 新版首页功能区
         "Ask": "询问",
@@ -14681,6 +14728,8 @@ I18N["zh-CN"]["repository/actions"] = { // 仓库 - 操作页面
                 "View job logs": "查看日志",
                 "View raw markdown": "查看原始 Markdown",
                 "Copy permalink": "复制永久链接",
+        "skipped:": "已跳过：",
+        "labeled by": "添加标签者",
     },
     "regexp": [ // 正则翻译
         [/^More actions for workflow run (\d+)$/, "工作流运行 $1 的更多操作"],
@@ -29215,6 +29264,167 @@ I18N["zh-CN"]["features"] = {
     },
 };
 
+I18N["zh-CN"]["features/copilot"] = {
+    "static": {
+        "Ai coding agent": "AI 编程智能体",
+        "Download for macOS (Silicon)": "下载 macOS 版（Apple 芯片）",
+        "GitHub Copilot App download options": "GitHub Copilot 应用下载选项",
+        "See plans & pricing": "查看套餐与定价",
+        "GitHub Copilot Desktop App": "GitHub Copilot 桌面应用",
+        "Install in CLI": "通过命令行安装",
+        "Copilot CLI install options": "Copilot CLI 安装选项",
+        "Open in Visual Studio Code": "在 Visual Studio Code 中打开",
+        "Open in IDE": "在 IDE 中打开",
+        "Open in VS Code": "在 VS Code 中打开",
+        "More ways to get started with GitHub Copilot": "开始使用 GitHub Copilot 的更多方式",
+        "Work with Copilot from task to merge": "使用 Copilot 从接手任务到合并代码",
+        "Start from an issue or pull request": "从议题或拉取请求开始",
+        "Start a session": "启动会话",
+        "Run tasks in parallel": "并行运行任务",
+        "Explore agent delegation": "了解如何将任务委派给智能体",
+        "Continue work across surfaces": "在不同平台上继续工作",
+        "Explore Copilot surfaces": "了解 Copilot 支持的平台",
+        "Automate recurring work": "自动处理重复任务",
+        "Create an automation": "创建自动化任务",
+        "Review local changes": "审查本地更改",
+        "Review a change": "审查更改",
+        "Review pull requests": "审查拉取请求",
+        "Explore Copilot code review": "了解 Copilot 代码审查",
+        "Use the right model for each task": "为每项任务选择合适的模型",
+        "Let Copilot choose": "让 Copilot 选择",
+        "Choose your model": "选择模型",
+        "Explore available models": "查看可用模型",
+        "Add cloud or local models": "添加云端或本地模型",
+        "Connect your models": "连接模型",
+        "GitHub Copilot benchmarks": "GitHub Copilot 基准测试",
+        "Compare models and harnesses": "比较模型和智能体运行框架",
+        "Extend Copilot": "扩展 Copilot",
+        "Start with your repository": "从你的仓库开始",
+        "Use repository context": "使用仓库上下文",
+        "Add your instructions": "添加自定义指令",
+        "Add instructions or skills": "添加指令或技能",
+        "Connect your services": "连接你的服务",
+        "Plans & pricing": "套餐与定价",
+        "What are GitHub AI Credits?": "什么是 GitHub AI 点数？",
+        "What happens when I hit my usage limit?": "达到用量上限后会怎样？",
+        "What is included in GitHub Copilot Free?": "GitHub Copilot 免费版包含哪些功能？",
+    },
+    "title": {
+        "static": {
+            "GitHub Copilot · Your AI coding agent · GitHub · GitHub": "GitHub Copilot · 你的 AI 编程智能体 · GitHub",
+        },
+    },
+};
+
+I18N["zh-CN"]["features/actions"] = {
+    "static": {
+        "Get started with actions": "开始使用 GitHub Actions",
+        "Hosted runners": "托管运行器",
+        "Matrix builds": "矩阵构建",
+        "Any language": "支持多种语言",
+        "Live logs": "实时日志",
+        "Built in secret store": "内置机密存储",
+        "Multi-container testing": "多容器测试",
+        "Kick off workflows on any GitHub event to automate tasks": "通过 GitHub 事件触发工作流，自动执行任务",
+        "Run a workflow on any event": "通过任意事件运行工作流",
+        "Actions marketplace": "Actions 市场",
+        "Explore the actions marketplace": "探索 Actions 市场",
+    },
+};
+
+I18N["zh-CN"]["features/code-quality"] = {
+    "static": {
+        "Stay in the workflow": "在现有工作流中处理问题",
+        "Fix issues as you review": "在审查时修复问题",
+        "Reduce backlog and ship faster": "减少积压问题，加快交付",
+        "Everything you need to enforce quality": "实施代码质量标准所需的工具",
+        "Detection built for AI-era code": "面向 AI 时代的代码检测",
+        "See how detection works": "了解检测原理",
+        "Fix at the source": "在源头修复问题",
+        "Explore Autofix": "了解自动修复",
+        "One standard, no matter who or what writes the code": "无论代码由谁编写，都执行统一标准",
+    },
+};
+
+I18N["zh-CN"]["pricing"] = {
+    "static": {
+        "Plans & Pricing": "套餐与定价",
+        "Try the Copilot-powered platform": "试用由 Copilot 驱动的平台",
+        "Start free for 30 days": "开始 30 天免费试用",
+        "Compare plans": "比较套餐",
+        "Free": "免费版",
+        "Team": "团队版",
+        "Enterprise": "企业版",
+        "The basics for individuals and organizations": "个人和组织的基础功能",
+        "Create a free organization": "创建免费组织",
+        "Includes:": "包含：",
+        "Unlimited public/private repositories": "公开和私有仓库数量不限",
+        "Dependabot security and version updates": "Dependabot 安全更新和版本更新",
+        "Issues & Projects": "议题与项目",
+        "Community support": "社区支持",
+        "Featured add-ons": "精选附加服务",
+        "GitHub Codespaces Access:": "GitHub Codespaces 使用权限：",
+        "Advanced collaboration for individuals and organizations": "个人和组织的高级协作功能",
+        "Continue with Team": "选择团队版",
+        "Everything from Free, plus:": "包含免费版全部功能，另有：",
+        "Access to GitHub Codespaces": "访问 GitHub Codespaces",
+        "Repository rules": "仓库规则",
+        "Multiple reviewers in pull requests": "拉取请求支持多位审查者",
+        "Draft pull requests": "拉取请求草稿",
+        "Code owners": "代码所有者",
+        "Required reviewers": "必需的审查者",
+        "Pages and Wikis": "Pages 与 Wiki",
+        "Environment deployment branches and secrets": "环境部署分支与机密",
+        "Web-based support": "网页支持",
+        "AI-powered development, governed at enterprise scale": "支持企业级管控的 AI 驱动开发",
+        "Start a free trial": "开始免费试用",
+        "Contact Sales": "联系销售",
+        "Everything from Team, plus:": "包含团队版全部功能，另有：",
+        "GitHub Enterprise now includes access to GitHub Copilot.": "GitHub 企业版现已包含 GitHub Copilot 使用权限。",
+        "GitHub Copilot access": "GitHub Copilot 使用权限",
+        "Agent governance": "智能体治理",
+        "Data residency": "数据驻留",
+        "Enterprise Managed Users": "企业托管用户",
+        "User provisioning through SCIM": "通过 SCIM 预配用户",
+        "Enterprise Account to centrally manage multiple organizations": "通过企业账户集中管理多个组织",
+        "Environment protection rules": "环境保护规则",
+        "Audit Log API": "审计日志 API",
+        "SAML single sign-on": "SAML 单点登录",
+        "Advanced auditing": "高级审计",
+        "Exclusive add-on": "专属附加服务",
+        "Learn more about Premium Support": "了解高级支持",
+        "Additional add-ons": "其他附加服务",
+        "See pricing": "查看价格",
+        "See pricing details": "查看定价详情",
+        "See plans & pricing": "查看套餐与定价",
+        "Code management": "代码管理",
+        "Code workflow": "代码工作流",
+        "Public repositories": "公开仓库",
+        "Private repositories": "私有仓库",
+        "Unlimited": "不限",
+        "per user / month": "每位用户每月",
+        "With policies and controls": "支持策略和管控",
+        "Ability to increase spend limit": "可提高支出上限",
+    },
+    "regexp": [
+        [/^([\d,]+) CI\/CD minutes\/month$/, "每月 $1 分钟 CI/CD 时长"],
+        [/^(\d+) ?(MB|GB) of Packages storage$/, "$1 $2 的软件包存储空间"],
+        [/^\$([\d,.]+) USD( per user \/ month)?$/, (_match, amount, monthly) =>
+            monthly ? `${amount} 美元 / 位用户 / 月` : `${amount} 美元`],
+    ],
+    "title": {
+        "static": {
+            "GitHub plans and pricing · GitHub": "GitHub 套餐与定价 · GitHub",
+        },
+    },
+};
+
+I18N["zh-CN"]["login"] = {
+    "static": {
+        "Uh oh!": "出错了！",
+    },
+};
+
 I18N["zh-CN"]["status"] = { // GitHub Status
     "static": {
         // https://www.githubstatus.com/
@@ -29842,6 +30052,7 @@ I18N["zh-CN"]["repository/actions/metrics/performance"] = {
 
 I18N["zh-CN"]["copilot"] = {
     "static": {
+        ...copilotComposer,
         // Copilot 自定义与连接器
         "Customize": "自定义",
         "Connectors": "连接器",
@@ -31108,6 +31319,10 @@ I18N["zh-CN"]["repository/agents"] = {
             const result = match(conf.rePagePathRepo, pathname);
             return result ? 'repository/' + result[1] : 'repository';
         }
+        if (parts[0] === 'features' && parts.length > 1) {
+            const featurePage = 'features/' + parts[1];
+            if (Object.hasOwn(locale, featurePage)) return featurePage;
+        }
         const result = match(conf.rePagePath, pathname);
         if (result) return result[1] || result.at(-1) || 'public';
         if (parts.length === 1 && !reserved.has(parts[0].toLowerCase())) {
@@ -31126,7 +31341,8 @@ I18N["zh-CN"]["repository/agents"] = {
         // Unknown subpages still get base repository/org and public translations.
         const base = page.startsWith('repository/') ? locale.repository
             : page.startsWith('orgs/') ? locale.orgs
-            : page.startsWith('page-profile/') ? locale['page-profile'] : null;
+            : page.startsWith('page-profile/') ? locale['page-profile']
+            : page.startsWith('features/') ? locale.features : null;
         const sections = [...new Set([locale.public, base, locale[page]].filter(Boolean))];
         staticDict = Object.assign(Object.create(null), ...sections.map(s => s.static || {}), extra);
         regexRules = [...countRules, ...sections.slice().reverse().flatMap(s => s.regexp || [])];
@@ -31182,10 +31398,22 @@ I18N["zh-CN"]["repository/agents"] = {
         // In issue controls, "React" is an action. Elsewhere it may be the framework name.
         const isReactionAction = page === 'repository/issues' && key === 'React'
             && element?.closest('tool-tip, [role="tooltip"], [data-component="Tooltip"], button:has(.octicon-smiley)');
+        // Translate the search group heading without changing saved query text.
+        if (key === "Recent" && element?.closest('qbsearch-input, [class*="Search-module__"], [role="dialog"]:has([role="combobox"])')
+            && !element.closest('[role="option"], [role="menuitem"], [role="link"], a, button')) {
+            return text.replace(key, "最近搜索");
+        }
         const navigationLabel = Object.hasOwn(navigationLabels, key) && element?.closest('header')
             ? navigationLabels[key] : undefined;
         const dialogText = key === 'OK' && element?.closest(dialogSelector)
             ? '确定' : translateUnstarDialog(key, element);
+        // React may split both amounts and their labels into separate text nodes.
+        if (element && /^(?:used|used \/|included)$/.test(key)) {
+            const amountLabel = /\$[\d,.]+\s*(?:used|included)/;
+            if (amountLabel.test(element.textContent) || amountLabel.test(element.parentElement?.textContent)) {
+                return text.replace('used', '已用').replace('included', '套餐内额度');
+            }
+        }
         const isLabelFilterHint = key === 'Use' && element?.textContent?.includes('to exclude labels.');
         let value = isReactionAction ? '添加表情回应'
             : isLabelFilterHint ? '按住'

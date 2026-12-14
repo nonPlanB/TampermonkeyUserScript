@@ -26,7 +26,7 @@
 
 | 脚本 | 当前源码版本 | 主要用途 | 匹配范围 |
 | --- | --- | --- | --- |
-| [GitHub汉化.js](./GitHub汉化.js) | `2.0.1-local.20261105` | 内置简体中文词库、动态界面翻译、手动翻译简介 | `https://github.com/*`、`https://gist.github.com/*`、`https://skills.github.com/*`、`https://education.github.com/*`、`https://www.githubstatus.com/*` |
+| [GitHub汉化.js](./GitHub汉化.js) | `2.0.5-local.20261214` | 内置简体中文词库、动态界面翻译、手动翻译简介 | `https://github.com/*`、`https://gist.github.com/*`、`https://skills.github.com/*`、`https://education.github.com/*`、`https://www.githubstatus.com/*` |
 | [抖音美化.js](./抖音美化.js) | `2025.10.5` | 界面精简、视频过滤、画质与全屏设置、直播优化、移动分享页适配 | `*://*.douyin.com/*`、`*://*.iesdouyin.com/*` |
 
 > 抖音脚本包含桌面页面和移动分享页的不同配置。桌面浏览器可以运行脚本，并不代表所有移动浏览器都支持 Tampermonkey；移动端需使用支持相应扩展的浏览器，具体功能以实际页面为准。
