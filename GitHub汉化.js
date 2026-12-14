@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GitHub 汉化
 // @namespace    https://github.com/nonPlanB/TampermonkeyUserScript
-// @version      2.0.5-local.20261214
+// @version      2.0.6-local.20261214
 // @description  补充新版 GitHub 产品页、定价页和公共界面汉化；内置简体词库，保留代码与用户内容。
 // @author       nonPlanB
 // @homepageURL  https://github.com/nonPlanB/TampermonkeyUserScript
@@ -9122,6 +9122,10 @@ I18N["zh-CN"]["page-new-repo"] = {// 仓库 - 新建/导入/复刻仓库
 
         // SHA-256 仓库公开预览
         "Hash algorithm": "哈希算法",
+        "Choose hash algorithm": "选择哈希算法",
+        "Choose how Git identifies objects in this repository. This cannot be changed after creation.": "选择 Git 在此仓库中标识对象的方式。仓库创建后无法更改此设置。",
+        "The default, supported by all Git versions and tools.": "默认选项，所有 Git 版本和工具均支持。",
+        "More secure, but requires Git 2.30 or later and compatible tools.": "更安全，但需要 Git 2.30 或更高版本以及兼容的工具。",
         "Choose a hash algorithm": "选择哈希算法",
         "You can't change a repository's hash algorithm after you create it.": "仓库创建后无法更改哈希算法。",
 
